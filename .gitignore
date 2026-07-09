@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.db
+
+# ROS2
+install/
+log/
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# Models (too large)
+*.gguf
+*.onnx
+*.bin
+*.safetensors
+
+# Secrets
+*.key
+*.pem
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/
+*.log
